@@ -14,6 +14,7 @@ class MiHeader extends HTMLElement {
                       <li><a href="index.html">Inicio</a></li>
                       <li><a href="sobre-mi.html">Sobre mí</a></li>
                       <li><a href="consultaonline.html">Consulta Online</a></li>
+                      <li><a href="entrenador.html">Entrenador</a></li>
                       <li><a href="recetas.html">Recetas</a></li>
                       <li><a href="pedidos.html">Pedidos</a></li>
                       <li><a href="testobesidad.html">Test Obesidad</a></li>
